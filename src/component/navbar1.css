@@ -1,0 +1,170 @@
+/* === Base Styles === */
+nav.navbar {
+  background-color: #fafaf8;
+  color: #69331b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  height: 4rem;
+  padding: 0 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* === Logo === */
+.logo img {
+  height: 50px;
+  width: auto;
+  max-width: 200px;
+  object-fit: contain;
+}
+
+/* === Nav Items === */
+.navitem {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navitem a {
+  color: #69331b;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navitem a:not(.active):hover {
+  background-color: #928f8b;
+  color: #fafaf8;
+}
+
+.navitem a.active {
+  background-color: #dad2c6;
+  color: #fafaf8;
+}
+
+.logout-btn {
+  background-color: transparent;
+  color: #69331b;
+  font-weight: bold;
+  border: 1px solid #69331b;
+  padding: 0.4rem 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #69331b;
+  color: #fafaf8;
+}
+
+.user-email {
+  font-size: 14px;
+  margin-right: 1rem;
+  color: #444;
+}
+
+/* === Hamburger Menu === */
+.ham-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.ham-menu span {
+  height: 3px;
+  width: 100%;
+  background-color: #69331b;
+  border-radius: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+.ham-menu.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.ham-menu.open span:nth-child(2) {
+  opacity: 0;
+}
+.ham-menu.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* === Responsive Design === */
+
+/* Extra small: max-width 575px */
+@media (max-width: 575px) {
+  .ham-menu {
+    display: flex;
+  }
+
+  .navitem {
+    display: none;
+    flex-direction: column;
+    background-color: #fafaf8;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    width: 100%;
+    padding: 1rem 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  .navitem.open {
+    display: flex;
+  }
+
+  .navitem a {
+    margin: 0.5rem 0;
+    text-align: center;
+  }
+
+  .logo img {
+    height: 30px;
+    max-width: 120px;
+  }
+}
+
+/* Small: 576px – 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+  .logo img {
+    height: 35px;
+    max-width: 140px;
+  }
+}
+
+/* Medium: 768px – 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+  .logo img {
+    height: 38px;
+    max-width: 150px;
+  }
+
+  .navitem a {
+    font-size: 15px;
+    padding: 0.5rem;
+  }
+}
+
+/* Large: 992px – 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .logo img {
+    height: 40px;
+    max-width: 160px;
+  }
+
+  .navitem a {
+    font-size: 16px;
+  }
+}

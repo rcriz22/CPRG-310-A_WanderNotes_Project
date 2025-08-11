@@ -1,0 +1,76 @@
+.postdetail-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: var(--card-bg, #fff);
+  color: var(--text-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.postdetail-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.postdetail-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.postdetail-tl {
+  font-size: 1rem;
+  color: var(--link-hover-color);
+  margin-bottom: 20px;
+}
+
+.postdetail-content p {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #444;
+}
+
+/* Responsive Media Queries */
+
+/* Extra small devices (max-width: 575px) */
+@media (max-width: 575px) {
+  .postdetail-title {
+    font-size: 1.75rem;
+  }
+
+  .postdetail-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Small devices (576px to 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .postdetail-title {
+    font-size: 2rem;
+  }
+
+  .postdetail-content p {
+    font-size: 1.05rem;
+  }
+}
+
+/* Medium devices (768px to 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .postdetail-title {
+    font-size: 2.25rem;
+  }
+}
+
+/* Large devices (992px to 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .postdetail-title {
+    font-size: 2.5rem;
+  }
+}

@@ -1,0 +1,120 @@
+/* Base styles */
+.abtme-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--card-bg, #fff);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  line-height: 1.8;
+}
+
+.abtme-title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color); 
+  text-align: center;
+  font-weight: 700;
+  border-bottom-color: var(--button-bg);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  color: var(--text-color);
+}
+
+p {
+  font-size: 1.05rem;
+  margin: 1rem 0;
+}
+
+ul {
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+}
+
+li {
+  margin-bottom: 0.8rem;
+  list-style: disc;
+}
+
+strong {
+  color: var(--link-color);
+}
+
+@media (max-width: 575px) {
+  .abtme-container {
+    padding: 1.5rem;
+  }
+
+  .abtme-title {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .abtme-container {
+    padding: 2rem;
+  }
+
+  .abtme-title {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  p, li {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .abtme-container {
+    padding: 2.5rem;
+  }
+
+  .abtme-title {
+    font-size: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.55rem;
+  }
+
+  p, li {
+    font-size: 1.05rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .abtme-container {
+    padding: 3rem;
+  }
+
+  .abtme-title {
+    font-size: 2.4rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  p, li {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,32 @@
+
+
+.travelstats-container {
+  padding: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.travelstats-title {
+  margin-bottom: 1rem;
+  transition: color 0.3s ease;
+}
+
+/* Light theme styles */
+.light-theme {
+  background-color: #f0f2f4;
+  color: #223944;
+}
+
+/* Dark theme styles */
+.dark-theme {
+  background-color: #0b0d0f;
+  color: #5e3926;
+}
+
+/* Customize recharts elements using CSS variables */
+:root {
+  --bar-color-light: #69331b;
+  --bar-color-dark: #d9b4a1;
+  --grid-color-light: #ddd;
+  --grid-color-dark: #555;
+}

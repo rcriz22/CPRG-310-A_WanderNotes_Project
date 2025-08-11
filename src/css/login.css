@@ -1,0 +1,153 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* background: #f9f9f9; */
+}
+
+.login-card {
+  background-color: var(--card-bg, #fff);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+
+.login-title {
+  font-size: 24px;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+
+.login-error {
+  color: red;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+
+.login-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--link-hover-color);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.login-form input:focus {
+  border-color: var(--button-bg);
+  border: solid 3px;
+  outline: none;
+}
+
+
+.btn-login {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: var(--button-text);
+  color: var(--button-bg);
+}
+
+
+.btn-google {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-google:hover {
+  background-color: var(--button-text);
+  color: var(--button-bg);
+}
+
+.password-reset {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.signup-link {
+  /* margin-top: 1rem; */
+  font-size: 1rem;
+}
+.signup-link a {
+  color: #0066cc;
+  text-decoration: none;
+}
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/*  Forgot Password */
+.forgot-link {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.forgot-link a {
+  color: #0066cc; 
+  text-decoration: none;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+.user-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 8px;
+  object-fit: cover;
+}
+
+
+
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .login-page {
+    padding: 1.5rem;
+  }
+
+  .login-page h1 {
+    font-size: 1.5rem;
+  }
+}

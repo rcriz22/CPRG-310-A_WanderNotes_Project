@@ -1,0 +1,35 @@
+/* .theme-settings {
+  background-color: var(--bg-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 350px;
+  margin: 10px
+} */
+
+.theme-settings h2 {
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.theme-settings button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: 2px solid var(--button-text);
+  padding: 0.5rem 1rem;
+  margin-right: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.theme-settings button:hover:not(:disabled) {
+  background-color: var(--button-hover-bg);
+  color: var( --button-text);
+}
+
+.theme-settings button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,202 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.desti-container {
+  padding: 2rem 1rem;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.desti-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--card-bg);
+  margin-bottom: 2rem;
+}
+
+
+.destipost-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+
+.destipost-detail {
+  background-color: var(--card-bg, #fff);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.destipost-detail:hover {
+  transform: translateY(-5px);
+}
+
+.destipost-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.destipost-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1rem;
+  color: var(--text-color);
+}
+
+.destipost-loc {
+  font-size: 0.95rem;
+  margin: 0 1rem;
+  color: var(--link-hover-color);  
+}
+
+.destipost-content {
+  font-size: 1rem;
+  margin: 1rem;
+  color: var(--link-color); 
+}
+
+.btn-desti {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  padding: 0.5rem 1rem;
+  margin: 1rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-desti:hover {
+  background-color: var(--button-hover-bg);
+}
+
+
+
+/* Extra small devices (max-width: 575px) */
+@media (max-width: 575px) {
+  .desti-title {
+    font-size: 2rem;
+  }
+
+  .destipost-content {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small devices (576px – 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .destipost-img {
+    height: 180px;
+  }
+}
+
+/* Medium devices (768px – 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .destipost-img {
+    height: 190px;
+  }
+}
+
+/* Large devices (992px – 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .destipost-img {
+    height: 200px;
+  }
+}
+
+/* Modal overlay and box (confirmation + login) */
+.modal-overlay {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0; */
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  animation: modalFadeIn .18s ease forwards;
+}
+
+/* The modal card */
+.modal-box {
+  background: var(--card-bg, #fff);
+  color: var(--text-color, #223944);
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  width: 92%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  transform-origin: center;
+  animation: modalPop .18s cubic-bezier(.2,.9,.3,1) forwards;
+  text-align: center;
+}
+
+.modal-box h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.15rem;
+}
+
+.modal-box p {
+  margin: 0.25rem 0 1rem 0;
+  font-size: 0.975rem;
+}
+
+/* Actions */
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.modal-close-btn {
+  background: var(--button-bg, #f0f2f4);
+  color: var(--button-text, #223944);
+  border: none;
+  padding: 0.55rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform .12s ease, background .12s ease;
+}
+.modal-close-btn:hover {
+  transform: translateY(-2px);
+  background: var(--button-hover-bg, #dad2d7);
+}
+
+/* Confirm text style */
+.confirm-text {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+/* Small card micro-animation for destination list */
+.destipost-detail {
+  transition: transform .18s ease, box-shadow .18s ease;
+  will-change: transform;
+}
+.destipost-detail:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Animations */
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalPop {
+  from { transform: scale(.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Responsive: make modal padding smaller on tiny screens */
+@media (max-width: 575px) {
+  .modal-box { padding: 1rem; }
+}
